@@ -1,0 +1,84 @@
+    <!-- Article Card -->
+        <article class="latest-card h-100">
+
+          <a href="#" class="article-link d-block">
+
+            <!-- Image -->
+            <div class="latest-image">
+
+              <img
+                [src]="adasaData.image"
+                alt="أساسيات إعدادات الكاميرا"
+                class="w-100 h-100">
+
+              <div class="image-overlay"></div>
+
+              <div class="image-category">
+              {{adasaData.category}}
+              </div>
+
+            </div>
+
+            <!-- Content -->
+            <div class="latest-content">
+
+              <!-- Date & Read Time -->
+              <div class="article-meta mb-3">
+
+                <span>
+                  <i class="fa-regular fa-clock"></i>
+                  {{adasaData.readTime}}
+                </span>
+
+                <span class="meta-dot"></span>
+
+                <span>
+                  {{adasaData.date}}
+                </span>
+
+              </div>
+
+              <!-- Title -->
+              <h3 class="latest-title mb-3">
+                {{adasaData.title}}
+              </h3>
+
+              <!-- Excerpt -->
+              <p class="latest-excerpt mb-4">
+               {{adasaData.excerpt}}
+              </p>
+
+              <!-- Footer -->
+              <div class="latest-footer">
+
+                <div class="author-info">
+
+                  <img
+                    [src]="adasaData.author.avatar"
+                    alt="داود خالد"
+                    class="author-avatar">
+
+                  <div>
+                    <p class="author-name mb-1">
+                      {{adasaData.author.name}}
+                    </p>
+
+                    <p class="author-role mb-0">
+                      {{adasaData.author.role}}
+                    </p>
+                  </div>
+
+                </div>
+
+                <div class="article-arrow">
+                  <i class="fa-solid fa-arrow-left"></i>
+                </div>
+
+              </div>
+
+            </div>
+
+          </a>
+
+        </article>
+

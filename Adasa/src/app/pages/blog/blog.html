@@ -1,0 +1,178 @@
+<section class="blog-intro position-relative overflow-hidden py-5">
+
+  <!-- Background Grid -->
+  <div class="intro-grid"></div>
+
+  <!-- Background Glow -->
+  <div class="intro-glow intro-glow-orange"></div>
+  <div class="intro-glow intro-glow-yellow"></div>
+
+  <!-- Content -->
+  <div class="container position-relative text-center">
+
+    <!-- Label -->
+    <div class="blog-label mb-4">
+      <i class="fa-solid fa-newspaper"></i>
+      <span>مدونتنا</span>
+    </div>
+
+    <!-- Title -->
+    <h1 class="blog-title mb-4">
+      استكشف <span class="gradient-text">مقالاتنا</span>
+    </h1>
+
+    <!-- Description -->
+    <p class="blog-description mx-auto mb-0">
+      اكتشف الدروس والرؤى وأفضل الممارسات للتطوير الحديث
+    </p>
+
+  </div>
+
+</section>
+<!-- Blog Filters -->
+<section class="blog-filters" dir="rtl">
+  <div class="container">
+    <div class="blog-filter-layout">
+
+      <!-- Category Tabs -->
+      <div class=" blog-tabs-wrapper">
+        <ul class="nav blog-tabs">
+
+          <li class="nav-item">
+            <button class="nav-link " [class.active]="selectedCategory==='all'"
+              (click)="selectedCategory='all'">
+              جميع المقالات
+            </button>
+          </li>
+
+          <li class="nav-item">
+            <button class="nav-link" [class.active]="selectedCategory==='إضاءة'"
+              (click)="selectedCategory='إضاءة'">
+              إضاءة
+            </button>
+          </li>
+
+          <li class="nav-item">
+            <button class="nav-link"
+              [class.active]="selectedCategory==='بورتريه'"
+              (click)="selectedCategory='بورتريه' ">
+              بورتريه
+            </button>
+          </li>
+
+          <li class="nav-item">
+            <button class="nav-link"
+              [class.active]="selectedCategory==='مناظر طبيعية'"
+              (click)="selectedCategory='مناظر طبيعية' ">
+              مناظر طبيعية
+            </button>
+          </li>
+
+          <li class="nav-item">
+            <button class="nav-link"
+              [class.active]="selectedCategory==='تقنيات'"
+              (click)="selectedCategory='تقنيات' ">
+              تقنيات
+            </button>
+          </li>
+
+          <li class="nav-item">
+            <button class="nav-link" [class.active]="selectedCategory==='معدات'" (click)="selectedCategory='معدات' ">
+              معدات
+            </button>
+          </li>
+
+        </ul>
+      </div>
+
+      <!-- Search -->
+      <div class=" blog-search-wrapper">
+        <div class="blog-search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="ابحث في المقالات..." />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Blog Articles -->
+<section class="blog-articles-section" dir="rtl">
+  <div class="container">
+
+    <div class="tab-content">
+      <div class="tab-pane active">
+
+        <div class="row g-4">
+ @if (selectedCategory==='all') {
+   <p>عرض <span
+              class="text-white opacity-100">{{currentCategory.length}}</span>
+            المقالات
+
+            </p>
+ }
+ @else {
+    <p>عرض <span
+              class="text-white opacity-100">{{currentCategory.length}}</span>
+            المقالات
+            في
+<span class="gradient-text">{{selectedCategory}}</span>
+            </p>
+ }
+
+
+          @for (article of paginatedPosts; track article.id) {
+
+          <div class="col-12 col-md-6 col-lg-4">
+
+            <app-article-card [adasaData]="article"></app-article-card>
+          </div>
+          }
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+  @if (totalPages > 1) {
+  <div class="d-flex justify-content-center align-items-center gap-2 mt-5 flex-wrap">
+
+    <!-- Previous -->
+    <button
+      class="pagination-btn"
+      [disabled]="currentPage === 1"
+      (click)="changePage(currentPage - 1)">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <!-- Page Numbers -->
+    @for (page of [].constructor(totalPages); track $index) {
+      <button
+        class="pagination-btn"
+        [class.active]="currentPage === $index + 1"
+        (click)="changePage($index + 1)">
+        {{ $index + 1 }}
+      </button>
+
+    }
+
+    <!-- Next -->
+    <button
+      class="pagination-btn"
+      [disabled]="currentPage === totalPages"
+      (click)="changePage(currentPage + 1)">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+  </div>
+}
+<div class="text-center mt-3">
+  <p class="page-info">
+    صفحة {{currentPage}} من {{totalPages}}
+  </p>
+</div>
+</section>

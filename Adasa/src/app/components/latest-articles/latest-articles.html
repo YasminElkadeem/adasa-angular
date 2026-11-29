@@ -1,0 +1,94 @@
+
+    <!-- Articles -->
+    <div class="row g-4">
+@for (article of latest; track article.id) {
+      <!-- Article Card -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="latest-card h-100">
+
+          <a href="#" class="article-link d-block">
+
+            <!-- Image -->
+            <div class="latest-image">
+
+              <img
+                [src]="article.image"
+                alt="أساسيات إعدادات الكاميرا"
+                class="w-100 h-100">
+
+              <div class="image-overlay"></div>
+
+              <div class="image-category">
+              {{article.category}}
+              </div>
+
+            </div>
+
+            <!-- Content -->
+            <div class="latest-content">
+
+              <!-- Date & Read Time -->
+              <div class="article-meta mb-3">
+
+                <span>
+                  <i class="fa-regular fa-clock"></i>
+                  {{article.readTime}}
+                </span>
+
+                <span class="meta-dot"></span>
+
+                <span>
+                  {{article.date}}
+                </span>
+
+              </div>
+
+              <!-- Title -->
+              <h3 class="latest-title mb-3">
+                {{article.title}}
+              </h3>
+
+              <!-- Excerpt -->
+              <p class="latest-excerpt mb-4">
+               {{article.excerpt}}
+              </p>
+
+              <!-- Footer -->
+              <div class="latest-footer">
+
+                <div class="author-info">
+
+                  <img
+                    [src]="article.author.avatar"
+                    alt="داود خالد"
+                    class="author-avatar">
+
+                  <div>
+                    <p class="author-name mb-1">
+                      {{article.author.name}}
+                    </p>
+
+                    <p class="author-role mb-0">
+                      {{article.author.role}}
+                    </p>
+                  </div>
+
+                </div>
+
+                <div class="article-arrow">
+                  <i class="fa-solid fa-arrow-left"></i>
+                </div>
+
+              </div>
+
+            </div>
+
+          </a>
+
+        </article>
+      </div>
+    }
+
+    </div>
+
+

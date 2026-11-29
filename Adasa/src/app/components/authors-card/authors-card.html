@@ -1,0 +1,36 @@
+<div class="team-card h-100 text-center p-4">
+
+  <!-- Image -->
+  <div class="team-image-wrapper mx-auto mb-4">
+    <img
+      [src]="adasaData.author.avatar"
+      alt="Author"
+      class="team-image">
+
+    <span class="verified-badge">
+      <i class="fa-solid fa-check"></i>
+    </span>
+  </div>
+
+  <!-- Info -->
+  <h5 class="team-name mb-1">{{adasaData.author.name}}</h5>
+  <p class="team-role mb-4"> {{adasaData.author.role}} </p>
+
+  <!-- Social Links -->
+  <div class="d-flex justify-content-center gap-3">
+
+    <a href="#" class="social-link">
+      <i class="fa-brands fa-x-twitter"></i>
+    </a>
+
+    <a href="#" class="social-link">
+      <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="#" class="social-link">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+
+  </div>
+
+</div>

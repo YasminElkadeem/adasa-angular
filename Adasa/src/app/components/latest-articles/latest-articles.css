@@ -1,0 +1,261 @@
+
+.latest-section {
+  background-color: #0a0a0a;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background Effect */
+.latest-background {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 33.333%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(249, 115, 22, 0.05), transparent);
+}
+
+/* Section Header */
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #f97316;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.label-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #f97316;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(249, 115, 22, 0.5);
+}
+
+.section-title {
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  color: #a3a3a3;
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #f97316;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.view-all-link:hover {
+  color: #fb923c;
+}
+
+.view-all-link i {
+  transition: transform 0.3s ease;
+}
+
+.view-all-link:hover i {
+  transform: translateX(-4px);
+}
+
+/* Card */
+.latest-card {
+  background-color: #161616;
+  border: 1px solid #262626;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.latest-card:hover {
+  border-color: rgba(249, 115, 22, 0.3);
+  transform: translateY(-5px);
+}
+
+.article-link {
+  text-decoration: none;
+  color: inherit;
+  height: 100%;
+}
+
+/* Image */
+.latest-image {
+  position: relative;
+  height: 210px;
+  overflow: hidden;
+}
+
+.latest-image img {
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.latest-card:hover .latest-image img {
+  transform: scale(1.1);
+}
+
+.image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.latest-card:hover .image-overlay {
+  opacity: 1;
+}
+
+/* Category */
+.image-category {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background-color: rgba(10, 10, 10, 0.8);
+  backdrop-filter: blur(8px);
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border: 1px solid #333333;
+  border-radius: 50px;
+}
+
+/* Content */
+.latest-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Meta */
+.article-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #737373;
+  font-size: 14px;
+}
+
+.article-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #525252;
+}
+
+/* Title */
+.latest-title {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+  min-height: 60px;
+  transition: color 0.3s ease;
+}
+
+.latest-card:hover .latest-title {
+  color: #f97316;
+}
+
+/* Excerpt */
+.latest-excerpt {
+  color: #a3a3a3;
+  font-size: 14px;
+  line-height: 1.8;
+  min-height: 50px;
+}
+
+/* Footer */
+.latest-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #262626;
+  margin-top: auto;
+}
+
+/* Author */
+.author-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.author-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #262626;
+  flex-shrink: 0;
+}
+
+.author-name {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.author-role {
+  color: #737373;
+  font-size: 12px;
+}
+
+/* Arrow */
+.article-arrow {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  background-color: rgba(249, 115, 22, 0.1);
+  border: 1px solid rgba(249, 115, 22, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f97316;
+  transition: all 0.3s ease;
+}
+
+.latest-card:hover .article-arrow {
+  background-color: #f97316;
+  border-color: transparent;
+  color: white;
+}
+
+.article-arrow i {
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .latest-content {
+    padding: 20px;
+  }
+
+  .latest-title {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,42 @@
+
+.section-label {
+  padding: 10px 20px;
+  border: 1px solid rgba(249, 115, 22, 0.35);
+  border-radius: 50px;
+  background: rgba(249, 115, 22, 0.08);
+  color: #f97316;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Animated Dots */
+.section-label-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #f97316;
+  border-radius: 50%;
+  animation: label-pulse 1.4s infinite;
+}
+
+@keyframes label-pulse {
+  50% {
+    opacity: 0.4;
+  }
+}
+
+
+.section-label-dot2 {
+  width: 6px;
+  height: 6px;
+  background-color: #f97316;
+  border-radius: 50%;
+  animation: label-pulse 1.3s infinite;
+}
+
+@keyframes label-pulse {
+  50% {
+    opacity: 0.4;
+  }
+}
+
+

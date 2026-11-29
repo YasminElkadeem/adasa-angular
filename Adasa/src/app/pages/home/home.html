@@ -1,0 +1,380 @@
+
+<section class="home-hero" dir="rtl">
+
+  <!-- Background Effects -->
+  <div class="hero-grid"></div>
+  <div class="hero-blob hero-blob-one"></div>
+  <div class="hero-blob hero-blob-two"></div>
+  <div class="hero-glow"></div>
+
+  <div class="container hero-container">
+
+    <div class="hero-content text-center mx-auto">
+
+      <!-- Welcome Label -->
+      <div class="section-label d-inline-flex align-items-center gap-2 mb-4">
+        <span class="status-dot"></span>
+        <span>مرحباً بك في عدسة</span>
+      </div>
+
+      <!-- Main Heading -->
+      <h1 class="hero-title fw-bold mb-4">
+        اكتشف <span class="gradient-text">فن</span>
+        <br>
+        التصوير الفوتوغرافي
+      </h1>
+
+      <!-- Description -->
+      <p class="hero-description mx-auto mb-5">
+        {{adasaData.siteInfo.description}}
+      </p>
+
+      <!-- Buttons -->
+      <div class="hero-buttons d-flex flex-column flex-sm-row justify-content-center gap-3 mb-5">
+
+        <a routerLink="/blog" class="btn-primary-custom d-inline-flex align-items-center justify-content-center gap-2">
+          <span>استكشف المقالات</span>
+          <i class="fa-solid fa-arrow-left"></i>
+        </a>
+
+        <a routerLink="/about" class="btn-secondary-custom d-inline-flex align-items-center justify-content-center gap-2">
+          <i class="fa-regular fa-circle-question"></i>
+          <span>اعرف المزيد</span>
+        </a>
+
+      </div>
+
+      <!-- Statistics -->
+      <div class="row g-3 stats-container mx-auto">
+
+        <div class="col-6 col-md-3">
+          <div class="glass-card h-100">
+            <i class="fa-solid fa-newspaper stat-icon"></i>
+            <p class="stat-number gradient-text">+{{adasaData.posts.length}} </p>
+            <p class="stat-label">مقالة</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="glass-card h-100">
+            <i class="fa-solid fa-users stat-icon"></i>
+            <p class="stat-number gradient-text">+10ألف</p>
+            <p class="stat-label">قارئ</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="glass-card h-100">
+            <i class="fa-solid fa-folder-open stat-icon"></i>
+            <p class="stat-number gradient-text">{{adasaData.categories.length}}</p>
+            <p class="stat-label">تصنيفات</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <div class="glass-card h-100">
+            <i class="fa-solid fa-pen-nib stat-icon"></i>
+            <p class="stat-number gradient-text">{{adasaData.posts.length}}</p>
+            <p class="stat-label">كاتب</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<app-featured-articles [adasaData]="adasaData"></app-featured-articles>
+
+
+<section class="categories-section py-5" dir="rtl">
+  <div class="container py-lg-4">
+
+    <!-- Section Header -->
+    <div class="text-center mb-5">
+
+      <div class="section-label mb-4">
+        <span class="label-dot"></span>
+        التصنيفات
+      </div>
+
+      <h2 class="section-title mb-3">
+        استكشف حسب الموضوع
+      </h2>
+
+      <p class="section-subtitle mx-auto">
+        اعثر على محتوى مصمم حسب اهتماماتك
+      </p>
+
+    </div>
+
+    <!-- Categories -->
+    <div class="row g-4">
+
+      <!-- Category Card -->
+      <div class="col-6 col-md-3">
+        <a href="#" class="category-card d-block">
+
+          <div class="category-overlay"></div>
+
+          <div class="category-content">
+
+            <div class="category-icon">
+              <i class="fa-solid fa-sun"></i>
+            </div>
+
+            <h3 class="category-title">
+              إضاءة
+            </h3>
+
+            <p class="category-count">
+              3 مقالة
+            </p>
+
+            <div class="category-arrow">
+              <i class="fa-solid fa-arrow-left"></i>
+            </div>
+
+          </div>
+
+        </a>
+      </div>
+
+      <!-- Category Card -->
+      <div class="col-6 col-md-3">
+        <a href="#" class="category-card d-block">
+
+          <div class="category-overlay"></div>
+
+          <div class="category-content">
+
+            <div class="category-icon">
+              <i class="fa-solid fa-user"></i>
+            </div>
+
+            <h3 class="category-title">
+              بورتريه
+            </h3>
+
+            <p class="category-count">
+              3 مقالة
+            </p>
+
+            <div class="category-arrow">
+              <i class="fa-solid fa-arrow-left"></i>
+            </div>
+
+          </div>
+
+        </a>
+      </div>
+
+      <!-- Category Card -->
+      <div class="col-6 col-md-3">
+        <a href="#" class="category-card d-block">
+
+          <div class="category-overlay"></div>
+
+          <div class="category-content">
+
+            <div class="category-icon">
+              <i class="fa-solid fa-mountain-sun"></i>
+            </div>
+
+            <h3 class="category-title">
+              مناظر طبيعية
+            </h3>
+
+            <p class="category-count">
+              2 مقالة
+            </p>
+
+            <div class="category-arrow">
+              <i class="fa-solid fa-arrow-left"></i>
+            </div>
+
+          </div>
+
+        </a>
+      </div>
+
+      <!-- Category Card -->
+      <div class="col-6 col-md-3">
+        <a href="#" class="category-card d-block">
+
+          <div class="category-overlay"></div>
+
+          <div class="category-content">
+
+            <div class="category-icon">
+              <i class="fa-solid fa-sliders"></i>
+            </div>
+
+            <h3 class="category-title">
+              تقنيات
+            </h3>
+
+            <p class="category-count">
+              5 مقالة
+            </p>
+
+            <div class="category-arrow">
+              <i class="fa-solid fa-arrow-left"></i>
+            </div>
+
+          </div>
+
+        </a>
+      </div>
+
+      <!-- Category Card -->
+      <div class="col-6 col-md-3">
+        <a href="#" class="category-card d-block">
+
+          <div class="category-overlay"></div>
+
+          <div class="category-content">
+
+            <div class="category-icon">
+              <i class="fa-solid fa-camera"></i>
+            </div>
+
+            <h3 class="category-title">
+              معدات
+            </h3>
+
+            <p class="category-count">
+              3 مقالة
+            </p>
+
+            <div class="category-arrow">
+              <i class="fa-solid fa-arrow-left"></i>
+            </div>
+
+          </div>
+
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="latest-section py-5" dir="rtl">
+  <div class="latest-background"></div>
+
+  <div class="container py-lg-4 position-relative">
+
+    <!-- Section Header -->
+    <div class="d-flex flex-column flex-md-row
+                justify-content-between align-items-md-end
+                gap-4 mb-5">
+
+      <div>
+        <div class="section-label mb-4">
+          <span class="label-dot"></span>
+          الأحدث
+        </div>
+
+        <h2 class="section-title mb-3">
+          أحدث المقالات
+        </h2>
+
+        <p class="section-subtitle mb-0">
+          محتوى جديد طازج من المطبعة
+        </p>
+      </div>
+
+      <a routerLink="/blog" class="view-all-link">
+        عرض جميع المقالات
+        <i class="fa-solid fa-arrow-left"></i>
+      </a>
+
+
+    </div>
+    <app-latest-articles [adasaData]="adasaData"></app-latest-articles>
+  </div>
+</section>
+<section class="newsletter-section py-5 position-relative overflow-hidden" dir="rtl">
+
+  <div class="newsletter-glow"></div>
+
+  <div class="container position-relative">
+
+    <div class="newsletter-card text-center p-4 p-md-5">
+
+      <!-- Icon -->
+      <div class="newsletter-icon mx-auto mb-4">
+        <i class="fa-regular fa-envelope"></i>
+      </div>
+
+      <!-- Title -->
+      <h2 class="newsletter-title mb-3">
+        اشترك في <span class="gradient-text">نشرتنا الإخبارية</span>
+      </h2>
+
+      <!-- Description -->
+      <p class="newsletter-description mx-auto mb-4">
+        احصل على نصائح التصوير الحصرية ودروس جديدة مباشرة في بريدك الإلكتروني
+      </p>
+
+      <!-- Form -->
+      <form class="newsletter-form d-flex flex-column flex-sm-row gap-3 mx-auto mb-4">
+
+        <input
+          type="email"
+          class="newsletter-input flex-grow-1"
+          placeholder="أدخل بريدك الإلكتروني">
+
+        <button type="submit" class="newsletter-btn">
+          اشترك الآن
+        </button>
+
+      </form>
+
+      <!-- Social Proof -->
+      <div class="newsletter-info d-flex flex-wrap align-items-center justify-content-center gap-3">
+
+        <div class="d-flex align-items-center gap-3">
+
+          <!-- Avatars -->
+          <div class="avatar-group d-flex">
+
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=32&h=32&fit=crop&crop=face"
+              alt="">
+
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=32&h=32&fit=crop&crop=face"
+              alt="">
+
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=32&h=32&fit=crop&crop=face"
+              alt="">
+
+          </div>
+
+          <span>
+            انضم لـ <strong>+10,000</strong> مصور
+          </span>
+
+        </div>
+
+        <span class="info-separator d-none d-sm-inline">•</span>
+
+        <span>بدون إزعاج</span>
+
+        <span class="info-separator d-none d-sm-inline">•</span>
+
+        <span>إلغاء الاشتراك في أي وقت</span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
